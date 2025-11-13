@@ -1,0 +1,11 @@
+D:\support\projects\FractionLibrary\bin\Debug\net8.0\FractionLibrary.deps.json
+D:\support\projects\FractionLibrary\bin\Debug\net8.0\FractionLibrary.dll
+D:\support\projects\FractionLibrary\bin\Debug\net8.0\FractionLibrary.pdb
+D:\support\projects\FractionLibrary\obj\Debug\net8.0\FractionLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\support\projects\FractionLibrary\obj\Debug\net8.0\FractionLibrary.AssemblyInfoInputs.cache
+D:\support\projects\FractionLibrary\obj\Debug\net8.0\FractionLibrary.AssemblyInfo.cs
+D:\support\projects\FractionLibrary\obj\Debug\net8.0\FractionLibrary.csproj.CoreCompileInputs.cache
+D:\support\projects\FractionLibrary\obj\Debug\net8.0\FractionLibrary.dll
+D:\support\projects\FractionLibrary\obj\Debug\net8.0\refint\FractionLibrary.dll
+D:\support\projects\FractionLibrary\obj\Debug\net8.0\FractionLibrary.pdb
+D:\support\projects\FractionLibrary\obj\Debug\net8.0\ref\FractionLibrary.dll
